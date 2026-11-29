@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Bodoni FLF";
+  src: url("../assets/fonts/BodoniFLF-Roman.woff2") format("woff2"), url("../assets/fonts/BodoniFLF-Roman.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bodoni FLF";
+  src: url("../assets/fonts/BodoniFLF-Italic.woff2") format("woff2"), url("../assets/fonts/BodoniFLF-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bodoni FLF";
+  src: url("../assets/fonts/BodoniFLF-Bold.woff2") format("woff2"), url("../assets/fonts/BodoniFLF-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bodoni FLF";
+  src: url("../assets/fonts/BodoniFLF-BoldItalic.woff2") format("woff2"), url("../assets/fonts/BodoniFLF-BoldItalic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
